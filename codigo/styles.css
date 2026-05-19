@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+*{
+    font-family: arial, sans-serif;
+}
+#tiempo-de-prep-titulo{
+    font-size: 25px;
+    font-weight: 630;
+    height: 50px;
+    color: rgb(189, 109, 123);
+}
+#tiempo-de-prep{
+    background-color: rgb(212, 213, 255);
+    border-radius: 5px;
+}
+#ingredientes-titulo{
+    font-size: 35px;
+    font-weight: 630; 
+    color: brown;
+}
+#ingredientes{
+    font-weight: 500;
+}
+#titulo-instrucciones{
+    font-size: 35px;
+    font-weight: 630; 
+    color: brown;
+}
+#titulo-nutricion{
+    font-size: 35px;
+    font-weight: 630; 
+    color: brown;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td{
+    border-bottom: 1px solid black;
+    padding: 2px;
+    text-align: left;
+}
+th{
+    font-weight: 100;
+}
+td{
+    color: blueviolet;
+    font-weight: bold;
+    font-size: 19px;
+}
+.ultima-fila th, .ultima-fila td {
+    border-bottom: none; 
+}
+p, li, #tiempo-de-prep, #ingredientes, #instrucciones, #nutricion{
+    font-family: 'Outfit', sans-serif;
+}
+span{
+    color: rgb(189, 109, 123);
+    font-weight: 600;
+}
